@@ -1,0 +1,25 @@
+[
+    {
+        "Nama":"Muhammad Fauzan AKbar",
+        "TTL":"Bandung, 16-11-2008",
+        "Umur":"16",
+        "Agama":"Islam",
+        "Sekolah":"SMK MARHAS MARGAHAYU",
+        "Kelas":"XI PPLG 3",
+        "alamat": {
+            "Jalan":"Jl.Kopo Sayati ",
+            "Desa":"Sayati",
+            "Kecamatan":"Margahayu"
+        },
+        "Hobi":[
+            "Futsal",
+            "Membaca",
+            "Game"
+        ],
+        "Kontak":{
+            "Instagram":"@uzaaaann",
+            "WhastApp":"083832324666"
+        }
+    }
+    
+]

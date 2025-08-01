@@ -1,0 +1,104 @@
+[
+    {
+        "Hero":"Wanwan",
+        "Role": "Marksman" ,
+        "skill 1":{
+            "skill":"swallow's path",
+            "deskripsi":"Wanwan melemparkan Fire Swallow ke arah target, memicu Tiger Pace sekaligus memberikan 120 (+40% Total Physical Attack) Physical Damage kepada musuh di jalurnya. Fire Swallow kemudian berubah menjadi 3 Swallow Dagger yang berputar. Setelah jeda singkat, Swallow Dagger ini akan terbang kembali ke Wanwan satu demi satu, memberikan 60 (+65% Total Physical Attack) Physical Damage kepada musuh yang sedang bergerak kembali dan memperlambat mereka sebesar 30% selama 1,5 detik. Musuh yang terkena Swallow Dagger dua kali akan lumpuh selama 0,5 detik"
+        },
+            "skill 2":{
+                "skill":"Needles in Flowers",
+                "deskripsi":"Wanwan menghilangkan semua efek kontrol pada dirinya sendiri dan memicu Tiger Pace. Sementara itu, ia menembakkan Deadly Needles ke segala arah, memberikan 150 (+60% Total Physical Attack) Physical Damage kepada musuh yang terkena."
+            },
+            "skill 3":{
+                "skil":"Crossbow of Tang",
+                "deskripsi":"Wanwan melompat ke udara dan menembakkan panah ke hero musuh target selama 2,5 detik secara beruntun, memberikan 60 (+35% Total Physical Attack) Physical Damage per panah. Jika target terbunuh selama serangan ini, Wanwan akan beralih ke hero musuh lain dalam jangkauan serangannya, mendapatkan 30% Attack Speed, dan memperpanjang durasi skill sebesar 1 (efek ini dapat dipicu hingga 3 kali). Wanwan tidak dapat ditargetkan dan tidak terkalahkan selama durasi skill dan dapat memicu Tiger Pace setelah membunuh musuh dan di akhir durasi skill.Crossbow of Tang hanya dapat digunakan pada hero musuh dengan semua kelemahan mereka terkena dan Wanwan mendapatkan 100% Movement Speed selama durasi skill. Damage ini dianggap sebagai damage Basic Attack, dan laju tembakannya berskala dengan Attack Speed Wanwan."
+            },
+            "counter Hero":[
+            "Lancelot",
+            "gord"
+        ]
+        
+        },
+    {
+        "Hero":"Hayabusa",
+        "Role":"Assassin",
+            "skill 1":{
+                "skill":"Ninjutsu: Phantom Shuriken",
+                "deskripsi":"Hayabusa melemparkan tiga shuriken yang kembali ke arah target, masing-masing memberikan 220 (+75% Serangan Fisik Ekstra) Kerusakan Fisik kepada musuh yang terkena dan memperlambat mereka sebesar 35% selama 2 detik. Musuh yang terkena beberapa shuriken menerima 70% lebih sedikit kerusakan setelah serangan pertama, dan Creep menerima 50% lebih sedikit kerusakan setelah serangan pertama. Hayabusa memulihkan 10 energi ketika mengenai musuh non-Minion."
+                
+        },
+        "skill 2":{
+            "skill":"Ninjutsu: Quad Shadow",
+            "deskripsi":"Hayabusa melesat ke arah target dan melepaskan empat phantom yang bergerak ke arah berbeda. Phantom-phantom tersebut akan tetap berada di ujung jalur mereka atau menempel pada hero musuh pertama yang terkena, memberikan 130 (+30% Serangan Fisik Ekstra) Physical Damage dan memperlambat mereka sebesar 40% selama 2 detik. Hayabusa akan langsung berhenti jika mengenai hero musuh saat melesat.Gunakan Kembali: Hayabusa berteleportasi ke lokasi phantom dan mengurangi cooldown Ninjutsu: Phantom Shuriken sebesar 1 detik. Jika phantom menempel pada hero musuh, ia juga memberikan 130 (+30% Serangan Fisik Ekstra) Physical Damage kepada musuh."
+        },
+        "skill 3":{
+            "skill":"Ougi:Shadow Kill",
+            "deskripsi":"Hayabusa menyatu dengan bayangan dan melancarkan 6 serangan target tunggal ke musuh di area tersebut, masing-masing memberikan 140 (+40% Serangan Fisik Ekstra) Kerusakan Fisik.Serangan ini memprioritaskan musuh dengan Tanda Bayangan dan masing-masing akan memakan satu tanda untuk memberikan 90 (+40% Serangan Fisik Ekstra) Kerusakan Fisik ekstra. Shadow Kill tidak menerapkan Tanda Bayangan."
+        },
+        "counter Hero":[
+            "Franco",
+            "Kaja"
+        ]
+},
+{
+    "Hero":"Julian",
+    "Role":"Assassin/Fighter",
+    "skill 1":{
+        "skill":"scythe",
+        "deskripsi":"Julian melemparkan sabit terbang ke arah target, memberikan 420 (+140% Total Magic Power) Magic Damage ke musuh di sepanjang jalan dan memperlambat mereka sebesar 30% selama 1 detik. Sabit tersebut menghilang saat mengenai musuh non-minion."
+    },
+    "skill 2":{
+        "skill":"sword",
+        "deskripsi":"Julian memanggil pedang terbang dan menerjang ke arah target, memberikan 400 (+80% Total Magic Power) Magic Damage ke musuh di sepanjang jalan."
+    },
+    "skill 3":{
+        "skill":"chain",
+        "deskripsi":"Julian melemparkan rantai ke lokasi target, memberikan 300 (+100% Total Magic Power) Magic Damage ke musuh yang terkena setelah penundaan singkat dan melumpuhkan mereka selama 1,2 detik."
+    },
+    "counter Hero":[
+        "Joy",
+        "Harith"
+    ]
+},
+{
+    "Hero":"Cici",
+    "Role":"Fighter",
+    "skill 1":{
+        "skill":"Yo-Yo Blitz",
+        "deskripsi":"Cici menggunakan Yoyo untuk menyerang musuh terdekat dalam jangkauan secara terus-menerus (dengan memprioritaskan hero) selama 3,5 detik, mengenai mereka hingga 10 kali, dan memberikan Physical Damage sebesar 70 ditambah 3 (+1,2% Ekstra Physical Attack) % dari Max HP target per serangan. Cici dapat bergerak dan menggunakan skill lain selama serangan ini. Jika tidak ada musuh dalam jangkauan, Yoyo akan menyerang Turret atau Markas. Skill ini memberikan 20% damage ekstra kepada Minion."
+    },
+    "skill 2":{
+        "skill":"Buoyant Bounce",
+        "deskripsi":"Cici melompat ke lokasi target. Jika ia mendarat di unit mana pun (kecuali Turret dan Pangkalan), ia dapat melompat lagi ke arah Joystick. Jika ia mendarat di musuh dengan lompatan pertama, ia memberikan 200 (+40% Total Serangan Fisik) Kerusakan Fisik kepada mereka."
+    },
+    "skill 3":{
+        "skill":"Curtain Call",
+        "deskripsi":"Cici melempar Yoyo ke hero musuh target dan menghubungkannya dengan hero musuh terdekat lainnya, memberikan 100 (+10% Total Physical Attack) Physical Damage, memperlambat mereka sebesar 30%, dan menarik mereka bersama selama 4 detik. Selama waktu ini, Cici dapat menggunakan Yo-Yo Blitz untuk menyerang kedua target yang terhubung secara bersamaan. Jika hanya satu target yang berada dalam jangkauan Yo-Yo Blitz, Cici akan menyerang target tersebut dua kali, tetapi damage serangan kedua akan berkurang menjadi 25%."
+    },
+    "counter Hero":[
+        "Saber",
+        "Kaja"
+    ]
+},
+{
+    "Hero":"Zhuxin",
+    "Role":"Mage",
+    "skill 1":{
+        "skill":"Fluttering Grace",
+        "deskripsi":"Zhuxin memberikan 150 (+30% Total Magic Power) Magic Damage kepada semua musuh di area berbentuk kipas dan memberikan 1 tumpukan Soul Snare. Zhuxin juga memperlambat semua hero musuh yang terkena serangan sebesar 20% dan mendapatkan tambahan 20% Movement Speed selama 1,5 detik."
+    },
+    "skill 2":{
+        "skill":"Lantern Flare",
+        "deskripsi":"Hold Zhuxin dapat menggerakkan Spirit Lantern dengan tombol skill, memberikan 33 (+28% Total Magic Power) Magic Damage kepada semua musuh dalam jangkauan setiap 0,25 detik (damage kepada Minion meningkat 28%) dan menerapkan Soul Snare kepada hero musuh yang terkena, setiap kali menghabiskan 120 Mana. Ketika hero musuh memiliki 10 tumpukan Soul Snare, Crimson Butterflies akan menangkap mereka, menarik mereka ke udara selama 1 detik. Release: Melempar semua musuh yang ditangkap ke lokasi target, memberikan 300 (+150% Total Magic Power) Magic Damage kepada semua musuh di area tersebut. (Jika musuh menerima damage beberapa kali, damage yang diterima selanjutnya akan berkurang 80%.)"
+    },
+    "skill 3":{
+        "skill":"Crimson Beacon",
+        "deskripsi":"Zhuxin berkedip ke lokasi target sambil mendapatkan perisai sebesar 400 (+100% Total Magic Power). Saat terbang, ia menciptakan medan di sekelilingnya selama 6 detik. Medan tersebut memberikan 60 (+20% Total Magic Power) Magic Damage dan memberikan 1 tumpukan Soul Snare kepada musuh setiap 1 detik."
+    },
+    "counter Hero":[
+        "Saber",
+        "Fanny"
+    ]
+}
+]
